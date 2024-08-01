@@ -1,6 +1,6 @@
 Setting up the SWAT+ model for an area requires many input datasets. For the ATUR project, the following steps were all completed in the QSWAT GUI (ver. x) in QGIS (ver. y). Any optional inputs and parameters not specified in the steps below were left as their defaults.
 
-**Full model input list: (use is broken down below)**
+## **Full model input list: (use is broken down below)**
 1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM) - 30 meters
 2. SSURGO and STATSGO soil map (gNATSGO Arizona geodatabase (https://nrcs.app.box.com/v/soils)) and properties (SWAT+ provided database) - 10 meters
 3. DSOL soil map and properties (https://doi.org/10.1016/j.catena.2023.107339) for Mexico and unsurveyed US areas - 250 meters
@@ -10,9 +10,9 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 1. PRISM daily precipitation and maximum & minimum temperature - 4 kilometers averaged to subbasin
 2. For Mexico subbasins, CONUS-404 daily precipitation and maximum & minimum temperature - 4 kilometers averaged to subbasin
 
-**Model setup steps with detailed inputs:**
+## **Model setup steps with detailed inputs:**
 
-1. Watershed Delineation: uses a digital elevation model, TauDEM, and user specifications to create subbasins and channel networks.
+### 1. Watershed Delineation: uses a digital elevation model, TauDEM, and user specifications to create subbasins and channel networks.
 
 **Inputs:**
 * SRTM DEM
@@ -27,7 +27,7 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 * Create landscapes: creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
      - designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
 
-2. Creating HRUs: uses soil and landcover inputs and user specifications to parameterize _hydrological response units_ (HRUs), the spatial objects for which model outputs are calculated.
+### 2. Creating HRUs: uses soil and landcover inputs and user specifications to parameterize _hydrological response units_ (HRUs), the spatial objects for which model outputs are calculated.
 
 **Inputs:**
 * NATSGO or NATSGO + DSOL soils

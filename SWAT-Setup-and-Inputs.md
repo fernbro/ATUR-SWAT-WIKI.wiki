@@ -1,10 +1,22 @@
-Setting up the SWAT+ model for an area requires many input datasets. For the ATUR project, the following steps were all completed in the QSWAT GUI (ver. x) in QGIS (ver. y). 
+Setting up the SWAT+ model for an area requires many input datasets. For the ATUR project, the following steps were all completed in the QSWAT GUI (ver. x) in QGIS (ver. y). Any optional inputs and parameters not specified in the steps below were left as their defaults.
+
+**Full model input list: (use is broken down below)**
+1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM)
+2. DSOL Soils (https://doi.org/10.1016/j.catena.2023.107339)
+
 
 1. Watershed Delineation: uses a digital elevation model, TauDEM, and user-specified parameters to create subbasins and channel networks.
 
 **Inputs:**
-* Shuttle Radar Topography Mission (SRTM) Digital elevation model
+* SRTM DEM
+**Parameters:**
 * Stream threshold: the area draining into a cell that defines the start of a _stream_
 > * set to 50 square kilometers
 * Channel threshold: area draining into a cell that defines the start of a _channel_
 > * set to 5 square kilometers. Channel and stream processes are modeled slightly differently, but this threshold is flexible.
+* Merge threshold: used to merge small subbasins below this size with nearby subbasins.
+> * set to 5% of average subbasin area.
+* Create landscapes: creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
+> * designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
+
+2. Creating HRUs: uses soil, 

@@ -12,6 +12,7 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 
 **Inputs:**
 * SRTM DEM
+
 **Parameters:**
 * Stream threshold: the area draining into a cell that defines the start of a _stream_
 > set to 50 square kilometers

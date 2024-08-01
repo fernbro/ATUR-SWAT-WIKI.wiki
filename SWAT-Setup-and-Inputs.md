@@ -12,12 +12,12 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 
 **Model setup steps with detailed inputs:**
 
-1. Watershed Delineation: uses a digital elevation model, TauDEM, and user-specified parameters to create subbasins and channel networks.
+1. Watershed Delineation: uses a digital elevation model, TauDEM, and user specifications to create subbasins and channel networks.
 
 **Inputs:**
 * SRTM DEM
 
-**Parameters:**
+**User parameters:**
 * Stream threshold: the area draining into a cell that defines the start of a _stream_
 > set to 50 square kilometers
 * Channel threshold: area draining into a cell that defines the start of a _channel_
@@ -27,4 +27,13 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 * Create landscapes: creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
 > designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
 
-2. Creating HRUs: uses soil, 
+2. Creating HRUs: uses soil and landcover inputs and user specifications to parameterize _hydrological response units_ (HRUs), the spatial objects for which model outputs are calculated.
+
+**Inputs:**
+* NATSGO or NATSGO + DSOL soils
+* NALCMS land cover
+
+Each of these inputs requires a lookup table, which translates the thematic maps to SWAT-recognized soil and land cover types. This is how parameters are associated with particular HRUs. Lookup table documentation WIP.
+
+**User parameters:**
+*

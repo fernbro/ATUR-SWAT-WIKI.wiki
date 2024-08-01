@@ -2,8 +2,11 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 
 **Full model input list: (use is broken down below)**
 1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM)
-2. DSOL Soils (https://doi.org/10.1016/j.catena.2023.107339)
+2. SSURGO and STATSGO soil map (gNATSGO Arizona geodatabase (https://nrcs.app.box.com/v/soils)) and properties (SWAT+ provided database)
+3. DSOL soil map and properties (https://doi.org/10.1016/j.catena.2023.107339) for Mexico and unsurveyed US areas
+4. North American Land Change Monitoring System land cover 
 
+**Model setup steps with detailed inputs:**
 
 1. Watershed Delineation: uses a digital elevation model, TauDEM, and user-specified parameters to create subbasins and channel networks.
 

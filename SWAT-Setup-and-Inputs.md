@@ -19,7 +19,7 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 
 **User parameters:**
 * Stream threshold: the area draining into a cell that defines the start of a _stream_
-> set to 50 square kilometers
+ * set to 50 square kilometers
 * Channel threshold: area draining into a cell that defines the start of a _channel_
 > set to 5 square kilometers. Channel and stream processes are modeled slightly differently, but this threshold is flexible.
 * Merge threshold: used to merge small subbasins below this size with nearby subbasins.

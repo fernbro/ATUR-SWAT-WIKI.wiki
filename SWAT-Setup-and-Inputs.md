@@ -14,12 +14,12 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 * SRTM DEM
 **Parameters:**
 * Stream threshold: the area draining into a cell that defines the start of a _stream_
-> * set to 50 square kilometers
+> set to 50 square kilometers
 * Channel threshold: area draining into a cell that defines the start of a _channel_
-> * set to 5 square kilometers. Channel and stream processes are modeled slightly differently, but this threshold is flexible.
+> set to 5 square kilometers. Channel and stream processes are modeled slightly differently, but this threshold is flexible.
 * Merge threshold: used to merge small subbasins below this size with nearby subbasins.
-> * set to 5% of average subbasin area.
+> set to 5% of average subbasin area.
 * Create landscapes: creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
-> * designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
+> designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
 
 2. Creating HRUs: uses soil, 

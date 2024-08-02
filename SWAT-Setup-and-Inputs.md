@@ -29,13 +29,13 @@ The rest of the forcing inputs (relative humidity, wind speed and direction, and
 * SRTM DEM
 
 **User parameters:**
-* Stream threshold: the area draining into a cell that defines the start of a _stream_
+* **Stream threshold:** the area draining into a cell that defines the start of a _stream_
      - set to 50 square kilometers
-* Channel threshold: area draining into a cell that defines the start of a _channel_
+* **Channel threshold:** area draining into a cell that defines the start of a _channel_
      - set to 5 square kilometers. Channel and stream processes are modeled slightly differently, but this threshold is flexible.
-* Merge threshold: used to merge small subbasins below this size with nearby subbasins.
+* **Merge threshold:** used to merge small subbasins below this size with nearby subbasins.
      - set to 5% of average subbasin area.
-* Create landscapes: creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
+* **Create landscapes:** creates floodplain areas, important for groundwater exchange if the _gwflow_ module is in use.  
      - designated as an area two times the channel width (calculated with full-basin parameters using an equation described in the QSWAT documentation) as a _channel buffer_
 
 ### 2. Creating HRUs: uses soil and landcover inputs and user specifications to parameterize _hydrological response units_ (HRUs), the spatial objects for which model outputs are calculated.
@@ -50,5 +50,9 @@ Each of these inputs requires a lookup table, which translates the thematic maps
 
 HRUs are created from discrete spatial combinations of land cover, soil type, and slope.
 
-* Slope bands: the provided values delineate slope values that will separate HRUs, allowing for flexible complexity in hillslope processes. For DEM cells with slope values within a slope band, these cells will be grouped together for the purposes of creating spatial objects in the model.
+* **Slope bands:** the provided values delineate slope values that will separate HRUs, allowing for flexible complexity in hillslope processes. For DEM cells with slope values within a slope band, these cells will be grouped together for the purposes of creating spatial objects in the model.
      - set to 0% and 15% (HRUs will _not_ contain cells with slope values both above and below 15%)
+* **Delineation thresholds**: to reduce the number of HRUs (create a coarser representation of the landscape), spatial objects can be filtered  out and combined with others.
+     - set to filter by percentage of landscape unit
+     - filters used were 20% for land use, soil, and slope
+     - the wooded wetland (wewo) land use type was exempt from the filter

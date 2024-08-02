@@ -47,4 +47,8 @@ The rest of the forcing inputs (relative humidity, wind speed and direction, and
 Each of these inputs requires a lookup table, which translates the thematic maps to SWAT-recognized soil and land cover types. This is how parameters are associated with particular HRUs. Lookup table documentation WIP.
 
 **User parameters:**
-*
+
+HRUs are created from discrete spatial combinations of land cover, soil type, and slope.
+
+* Slope bands: the provided values delineate slope values that will separate HRUs, allowing for flexible complexity in hillslope processes. For DEM cells with slope values within a slope band, these cells will be grouped together for the purposes of creating spatial objects in the model.
+     - set to 0% and 15% (HRUs will _not_ contain cells with slope values both above and below 15%)

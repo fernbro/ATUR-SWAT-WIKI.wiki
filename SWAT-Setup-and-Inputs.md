@@ -14,7 +14,7 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 
 **Forcing data:**
 
-Values come at a 4 km resolution, but were averaged to the subbasin (approximately HUC12 scale) as SWAT+ uses one weather station per subbasin.
+Values come at a 4 km resolution, but were averaged across the subbasins (approximately HUC12 scale) as SWAT+ uses one weather station per subbasin.
 
 1. PRISM daily precipitation and maximum & minimum temperature 
 2. For Mexico subbasins, CONUS-404 daily precipitation and maximum & minimum temperature 

@@ -1,14 +1,22 @@
 Setting up the SWAT+ model for an area requires many input datasets. For the ATUR project, the following steps were all completed in the QSWAT GUI (ver. x) in QGIS (ver. y). Any optional inputs and parameters not specified in the steps below were left as their defaults.
 
 ## **Full model input list: (use is broken down below)**
-1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM) - 30 meters
-2. SSURGO and STATSGO soil map (gNATSGO Arizona geodatabase (https://nrcs.app.box.com/v/soils)) and properties (SWAT+ provided database) - 10 meters
-3. DSOL soil map and properties (https://doi.org/10.1016/j.catena.2023.107339) for Mexico and unsurveyed US areas - 250 meters
-4. North American Land Change Monitoring System land cover - 30 meters
+
+**Spatial data:**
+1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM) 
+     - 30 meters
+2. SSURGO and STATSGO soil map (gNATSGO Arizona geodatabase (https://nrcs.app.box.com/v/soils)) and properties (SWAT+ provided database) 
+     - 10 meters
+3. DSOL soil map and properties (https://doi.org/10.1016/j.catena.2023.107339) for Mexico and unsurveyed US areas 
+     - 250 meters
+4. North American Land Change Monitoring System land cover 
+     - 30 meters
 
 **Forcing data:**
-1. PRISM daily precipitation and maximum & minimum temperature - 4 kilometers averaged to subbasin
-2. For Mexico subbasins, CONUS-404 daily precipitation and maximum & minimum temperature - 4 kilometers averaged to subbasin
+1. PRISM daily precipitation and maximum & minimum temperature 
+     - 4 kilometers averaged to subbasin
+2. For Mexico subbasins, CONUS-404 daily precipitation and maximum & minimum temperature 
+     - 4 kilometers averaged to subbasin
 
 ## **Model setup steps with detailed inputs:**
 

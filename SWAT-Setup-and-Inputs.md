@@ -9,8 +9,9 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
      - 10 meters
 3. DSOL soil map and properties (https://doi.org/10.1016/j.catena.2023.107339) for Mexico and unsurveyed US areas 
      - 250 meters
-4. North American Land Change Monitoring System land cover 
+4. North American Land Change Monitoring System land cover (2020)
      - 30 meters
+     - https://www.mrlc.gov/data/north-american-land-change-monitoring-system
 
 **Forcing data:**
 

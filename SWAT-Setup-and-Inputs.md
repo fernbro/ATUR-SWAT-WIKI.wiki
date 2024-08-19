@@ -13,6 +13,8 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
      - 30 meters
      - https://www.mrlc.gov/data/north-american-land-change-monitoring-system
 
+All data were reprojected to EPSG:32612 (UTM Zone 12N Projected CS)
+
 **Forcing data:**
 
 Values come at a 4 km resolution, but were averaged across the subbasins (approximately HUC12 scale) as SWAT+ uses one weather station per subbasin.

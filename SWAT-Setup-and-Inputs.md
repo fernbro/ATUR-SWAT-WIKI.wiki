@@ -3,7 +3,7 @@ Setting up the SWAT+ model for an area requires many input datasets. For the ATU
 ## **Full model input list: (use is broken down below)**
 
 **Spatial data:**
-1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM) 
+1. Shuttle Radar Topography Mission (SRTM) digital elevation model (DEM) (https://doi.org/10.5066/F7PR7TFT)
      - 30 meters
 2. SSURGO and STATSGO soil map (gNATSGO Arizona geodatabase, October 2023 (https://nrcs.app.box.com/v/soils)) and properties (SWAT+ provided database) 
      - 10 meters
